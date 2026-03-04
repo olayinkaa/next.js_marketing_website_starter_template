@@ -2,6 +2,7 @@
     "name": "nextjs-marketing-site-starter",
     "version": "0.1.0",
     "private": true,
+    "type": "module",
     "scripts": {
         "dev": "next dev",
         "start:dev": "next dev -p 4025",
